@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d1d1f;background:#f6f7f9}
+a{color:#0b63c5}header{background:#fff;border-bottom:1px solid #e4e6ea}.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}.logo{font-weight:800;font-size:22px;color:#e4572e;text-decoration:none}
+nav a{margin-right:14px;color:#444;text-decoration:none;font-size:14px}nav a:hover{text-decoration:underline}
+.tg{display:inline-block;background:#229ed9;color:#fff;font-weight:700;padding:12px 20px;border-radius:999px;text-decoration:none}.tg:hover{background:#1b86bb}
+.tg.big{font-size:20px;padding:16px 28px}.hero{text-align:center;padding:36px 0 20px}.hero h1{font-size:30px;margin:0 0 8px}.hero p{color:#555;margin:0 0 18px}
+h2{margin:28px 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e4e6ea;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}.card .b{padding:10px 12px}.card h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.price{font-size:20px;font-weight:800;color:#e4572e}.old{color:#888;text-decoration:line-through;font-size:14px;margin-left:6px}.badge{display:inline-block;background:#e4572e;color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px;margin-left:6px}
+.ended{filter:grayscale(1);opacity:.75}.tag-ended{display:inline-block;background:#666;color:#fff;font-size:12px;border-radius:6px;padding:2px 8px}
+.muted{color:#666;font-size:14px}.deal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;background:#fff;border:1px solid #e4e6ea;border-radius:12px;padding:20px;margin-top:20px}
+.deal img{width:100%;border-radius:8px}.deal h1{font-size:24px;margin:0 0 10px}.buy{display:inline-block;background:#e4572e;color:#fff;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none;margin:12px 0}
+.buy.off{background:#888}.box{background:#eef7fd;border-radius:10px;padding:14px;margin-top:16px}
+footer{margin-top:40px;padding:24px 0;border-top:1px solid #e4e6ea;color:#666;font-size:13px;background:#fff}
+@media(max-width:700px){.deal{grid-template-columns:1fr}.hero h1{font-size:24px}}
