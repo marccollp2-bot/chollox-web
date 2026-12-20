@@ -135,6 +135,15 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
 .buy:active { transform: scale(.97); }
 .buy.ended-buy { background: var(--ended); color: var(--ended-ink); font-size: var(--t-md); }
 .full-title { color: var(--ink-2); font-size: var(--t-sm); margin: 0; max-width: 65ch; }
+/* compartir (WhatsApp / Telegram con la cuenta del visitante) */
+.share { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin: 0 0 var(--s4); }
+.share-l { font-size: var(--t-sm); color: var(--ink); font-weight: 600; margin-right: var(--s1, .25rem); }
+.sh { display: inline-flex; align-items: center; font-size: var(--t-sm); font-weight: 650; padding: .5rem .9rem; border-radius: 999px; text-decoration: none; border: 1.5px solid currentColor; background: var(--surface); transition: background-color .15s var(--ease-out), transform .16s var(--ease-out); }
+.sh-wa { color: #13653c; }   /* verde WhatsApp oscurecido: 7:1 sobre blanco (AA) */
+.sh-tg { color: var(--tg); }
+.sh:hover { background: var(--paper); }
+.sh:active { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) { .sh:active { transform: none; } }
 .box { margin-top: var(--s6); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s5); }
 .box p { margin: 0 0 var(--s4); max-width: 55ch; }
 
